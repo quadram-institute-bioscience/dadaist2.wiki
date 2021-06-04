@@ -1,1 +1,6 @@
 Welcome to the dadaist2 wiki!
+
+### Libraries
+* [String templating](https://docs.python.org/3.4/library/string.html#template-strings) from Python standard library
+* [Logging](https://docs.python.org/3/library/logging.html) from Python standard library
+* [Rich](https://github.com/willmcgugan/rich) the coolest CLI/GUI tool
