@@ -8,5 +8,6 @@ Welcome to the dadaist2 wiki!
 
 
 ### Python packages
+* [httpie](https://github.com/httpie/httpie) CLI tool, uses setuptools
 * [umitools](https://github.com/weng-lab/umitools) bioinformatic tool, packaged in conda, uses setuptools
 * [nanosim](https://github.com/bcgsc/NanoSim) bioinformatic tool, packaged in conda 15k downloads, **no** setuptools
