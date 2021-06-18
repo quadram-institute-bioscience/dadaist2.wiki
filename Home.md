@@ -1,4 +1,9 @@
-Welcome to the dadaist2 wiki!
+Welcome to the dadaist2 **developers** wiki!
+
+# Dadaist Rhapsody
+
+### Features
+* [Configuration](config.md)
 
 ### Libraries
 * [String templating](https://docs.python.org/3.4/library/string.html#template-strings) from Python standard library
